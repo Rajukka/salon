@@ -842,22 +842,22 @@ Time: ${formData.time}`
             <p className="mb-4">
               📍 Address:
               <br />
-              Shop No. 12,
+              under ground of redtape,
               Near Metro Station,
-              Ghaziabad,
+              Pari Chowk,
               Uttar Pradesh
             </p>
 
             <p className="mb-4">
               📞 Contact Number:
               <br />
-              +91 9876543210
+              +91 9608503359
             </p>
 
             <p className="mb-4">
               ✉ Email:
               <br />
-              royalsalon@gmail.com
+              rajukka91@gmail.com
             </p>
 
           </div>
@@ -910,7 +910,7 @@ Time: ${formData.time}`
 
       {/* WhatsApp */}
       <a
-        href="https://wa.me/919876543210"
+        href="https://wa.me/919608503359"
         target="_blank"
         className="fixed bottom-24 md:bottom-6 right-6 bg-green-500 p-4 rounded-full text-white text-3xl shadow-lg z-50"
       >
@@ -918,27 +918,40 @@ Time: ${formData.time}`
       </a>
 
       {/* Mobile Bottom Nav */}
+            {/* Mobile Bottom Nav */}
       <div className="fixed bottom-0 left-0 w-full bg-zinc-900 border-t border-zinc-800 flex justify-around items-center py-3 md:hidden z-50">
 
-        <button className="flex flex-col items-center text-yellow-400 text-sm">
+        <a
+          href="#home"
+          className="flex flex-col items-center text-yellow-400 text-sm"
+        >
           <FaHome />
           Home
-        </button>
+        </a>
 
-        <button className="flex flex-col items-center text-gray-400 text-sm">
+        <a
+          href="#services"
+          className="flex flex-col items-center text-gray-400 text-sm"
+        >
           <FaCut />
           Services
-        </button>
+        </a>
 
-        <button className="flex flex-col items-center text-gray-400 text-sm">
+        <a
+          href="#gallery"
+          className="flex flex-col items-center text-gray-400 text-sm"
+        >
           <FaImages />
           Gallery
-        </button>
+        </a>
 
-        <button className="flex flex-col items-center text-gray-400 text-sm">
+        <a
+          href="#contact"
+          className="flex flex-col items-center text-gray-400 text-sm"
+        >
           <FaPhone />
           Contact
-        </button>
+        </a>
 
       </div>
 
